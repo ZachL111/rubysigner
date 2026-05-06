@@ -1,0 +1,73 @@
+{
+  "repo": "rubysigner",
+  "language": "Ruby",
+  "category": "Security tooling",
+  "goal": "Canonicalize payloads into deterministic webhook signing strings.",
+  "review_model": {
+    "terms": [
+      "trust boundary",
+      "claim drift",
+      "replay exposure",
+      "policy width"
+    ],
+    "lanes": [
+      "ship",
+      "watch",
+      "hold"
+    ],
+    "score": "signal * 2 + slack + confidence - drag * 3",
+    "purpose": "surface the domain-specific cases that need the most careful review"
+  },
+  "cases": [
+    {
+      "name": "baseline",
+      "focus": "trust boundary",
+      "signal": 51,
+      "slack": 29,
+      "drag": 8,
+      "confidence": 89,
+      "score": 196,
+      "lane": "ship"
+    },
+    {
+      "name": "stress",
+      "focus": "claim drift",
+      "signal": 49,
+      "slack": 42,
+      "drag": 22,
+      "confidence": 56,
+      "score": 130,
+      "lane": "watch"
+    },
+    {
+      "name": "edge",
+      "focus": "replay exposure",
+      "signal": 82,
+      "slack": 30,
+      "drag": 23,
+      "confidence": 85,
+      "score": 210,
+      "lane": "ship"
+    },
+    {
+      "name": "recovery",
+      "focus": "policy width",
+      "signal": 89,
+      "slack": 27,
+      "drag": 20,
+      "confidence": 92,
+      "score": 237,
+      "lane": "ship"
+    },
+    {
+      "name": "stale",
+      "focus": "trust boundary",
+      "signal": 67,
+      "slack": 42,
+      "drag": 9,
+      "confidence": 69,
+      "score": 218,
+      "lane": "ship"
+    }
+  ]
+}

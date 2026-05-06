@@ -1,0 +1,6 @@
+name,focus,signal,slack,drag,confidence,score,lane
+baseline,trust boundary,51,29,8,89,196,ship
+stress,claim drift,49,42,22,56,130,watch
+edge,replay exposure,82,30,23,85,210,ship
+recovery,policy width,89,27,20,92,237,ship
+stale,trust boundary,67,42,9,69,218,ship
